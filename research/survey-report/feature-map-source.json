@@ -1,0 +1,50 @@
+{
+  "source": "https://charlottezhuang97-jpg.github.io/ascend-learn-expertreview/?v=6491ced",
+  "sample": "11月版5份回答",
+  "x": "5 - absence acceptance mean",
+  "y": "presence liking mean",
+  "features": [
+    {
+      "id": 0,
+      "x": 3.4,
+      "y": 5,
+      "label": "环境配置"
+    },
+    {
+      "id": 1,
+      "x": 3.2,
+      "y": 5,
+      "label": "视频／白板"
+    },
+    {
+      "id": 2,
+      "x": 3.2,
+      "y": 4.6,
+      "label": "在线 IDE"
+    },
+    {
+      "id": 3,
+      "x": 3.2,
+      "y": 4.8,
+      "label": "可视化路径"
+    },
+    {
+      "id": 4,
+      "x": 3,
+      "y": 4.8,
+      "label": "代码帮助"
+    },
+    {
+      "id": 5,
+      "x": 3,
+      "y": 4.8,
+      "label": "测验推荐"
+    },
+    {
+      "id": 6,
+      "x": 3,
+      "y": 4.6,
+      "label": "定制路径"
+    }
+  ]
+}
