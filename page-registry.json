@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-20",
+  "updatedAt": "2026-12-03",
   "statuses": {
     "current": "当前探索方案，参与主链路演示并持续维护",
     "review": "过渡页面，保留用于对照，待决定是否并入当前方案",
@@ -14,7 +14,7 @@
     {"id":"certification-path","title":"推理开发者认证（工作级）","status":"current","source":"certification-path.html","publicPath":"certification-path.html?track=inference&level=ACDP","description":"首页输入工作级推理认证目标后直接进入的认证路径，按本地 Pixso 设计稿还原理论学习、考试与证书节点。"},
     {"id":"course-preview","title":"课程预览","status":"current","source":"course-preview.html","publicPath":"course-preview.html?course=training","description":"课程模块、单元、课程覆盖区域、真实环境复现与社区经验链路"},
     {"id":"learn","title":"沉浸式学习","status":"current","source":"learn.html","publicPath":"learn.html?course=training","description":"白板、视频、IDE 与 AI 学伴协作学习"},
-    {"id":"learn-stepwise","title":"AI 学伴 · 实验模式","status":"current","source":"learn-stepwise.html","publicPath":"learn-stepwise.html?course=mindie&mode=video&guide=open","description":"按设计方案呈现 MindIE 文本生成实验的环境准备、权重与镜像、推理配置、实验执行四组任务；保留七项操作的逐项确认与结果预览。"},
+    {"id":"learn-stepwise","title":"AI 学伴 · 实验模式","status":"current","source":"learn-stepwise.html","publicPath":"https://charlottezhuang97-jpg.github.io/ascend-learn-expertreview/learn.html?course=mindie&unit=1-1&mode=ide","description":"按设计方案呈现 MindIE 文本生成实验的环境准备、权重与镜像、推理配置、实验执行四组任务；保留七项操作的逐项确认与结果预览。"},
     {"id":"ai-companion","title":"AI 学伴","status":"current","source":"ai-companion.html","publicPath":"ai-companion.html","description":"个人能力同心环、学习建议与计划"},
     {"id":"knowledge-map","title":"知识地图","status":"current","source":"knowledge-map.html","publicPath":"knowledge-map.html","description":"CANN、生成式 AI 与大语言模型、智能体三大领域的分区知识网络、个人状态与 AI 推荐路线"},
 
@@ -47,6 +47,8 @@
     {"id":"course-preview-highfi-v2","title":"课程预览高保真 V2","status":"exploration","source":"outputs/ux-audit/course-preview-highfi-v2.html","publicPath":"lab/ux-audit/course-preview-highfi-v2.html","description":"课程预览视觉探索稿"},
     {"id":"course-preview-audit","title":"课程预览审查建议图","status":"exploration","source":"outputs/ux-audit/course-preview-audit-suggestion.html","publicPath":"lab/ux-audit/course-preview-audit-suggestion.html","description":"UX 审查后的对照建议"},
     {"id":"course-path-mapping-lowfi","title":"阶段与单元映射","status":"archive","source":"outputs/ux-audit/course-path-unit-mapping-lowfi.html","publicPath":"lab/ux-audit/course-path-unit-mapping-lowfi.html","description":"已归档的左侧阶段与右侧内容单卡单线映射探索"},
-    {"id":"content-generation-touchpoints","title":"内容生成触点","status":"lowfi","source":"outputs/ux-audit/content-generation-touchpoints-lowfi.html","publicPath":"lab/ux-audit/content-generation-touchpoints-lowfi.html","description":"搜索、AI 对话与课程预览的内容生成策略"}
+    {"id":"content-generation-touchpoints","title":"内容生成触点","status":"lowfi","source":"outputs/ux-audit/content-generation-touchpoints-lowfi.html","publicPath":"lab/ux-audit/content-generation-touchpoints-lowfi.html","description":"搜索、AI 对话与课程预览的内容生成策略"},
+    {"id":"course-knowledge-orbit","title":"课程知识图谱","status":"exploration","source":"previews/course-knowledge-orbit/index.html","publicPath":"previews/course-knowledge-orbit/","description":"四大领域的环形课程知识网络，支持节点聚焦、搜索、缩放与学习状态展示。","collaborators":["charlottezhuang97","Codex"]},
+    {"id":"course-knowledge-orbit-icon-styles","title":"知识节点图标 · 七套样式","status":"exploration","source":"previews/course-knowledge-orbit/icon-styles.html","publicPath":"previews/course-knowledge-orbit/icon-styles.html","description":"比较七套节点图标与三种学习状态，点击后将所选样式带入知识图谱。","collaborators":["charlottezhuang97","Codex"]}
   ]
 }

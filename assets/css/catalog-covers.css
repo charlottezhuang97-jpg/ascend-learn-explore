@@ -1,5 +1,6 @@
 /* Current-scheme covers: seven cells from one consistent illustration atlas. */
 .cards { gap: 20px; }
+.cards > .card { border: 0; }
 .group-head { margin-bottom: 18px; }
 .group-head > span { color: var(--secondary); font-size: 12px; white-space: nowrap; }
 .illustrated-card {

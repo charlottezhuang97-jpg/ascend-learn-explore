@@ -35,6 +35,12 @@ if [[ -d "$repo_root/explorations" ]]; then
   cp -R "$repo_root/explorations" "$dist/explorations"
 fi
 
+# Keep the published course graph and icon gallery in the existing Pages artifact.
+if [[ -d "$repo_root/previews/course-knowledge-orbit" ]]; then
+  mkdir -p "$dist/previews/course-knowledge-orbit"
+  cp -R "$repo_root/previews/course-knowledge-orbit/." "$dist/previews/course-knowledge-orbit/"
+fi
+
 touch "$dist/.nojekyll"
 
 write_redirect() {
