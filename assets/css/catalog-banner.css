@@ -41,7 +41,7 @@
 .catalog-has-hero .shell > .hero { display: flex; flex-direction: column; align-items: stretch; gap: 0; max-width: none; margin: 0 0 28px; padding: 22px 0 8px; text-align: left; }
 .catalog-has-hero :is(.shell, .page-shell) > .hero h1 { color: var(--ink); font-size: 36px; font-weight: 500; line-height: 1.3; letter-spacing: normal; margin: 8px 0 14px; }
 .catalog-has-hero .shell > .hero p { flex: 1; min-width: 0; max-width: none; margin: 0; line-height: 1.8; }
-.catalog-has-hero .hero-meta { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.catalog-has-hero .shell .hero-meta { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .catalog-has-hero .summary { flex: 0 1 auto; max-width: 52%; justify-content: flex-start; }
 .catalog-has-hero .summary button { min-height: 32px; padding: 6px 10px; border: 1px solid transparent; border-radius: 999px; background: rgba(255,255,255,.045); color: #b1bbd1; font: inherit; font-size: 12px; white-space: nowrap; cursor: pointer; }
 .catalog-has-hero .summary button[aria-pressed="true"] { background: #03050b; border-color: transparent; color: #fff; }
@@ -62,7 +62,7 @@
 @media (max-width: 600px) {
   .catalog-has-hero::before { height: 620px; }
   .catalog-has-hero .shell > .hero { padding-top: 0; }
-  .catalog-has-hero .hero-meta { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .catalog-has-hero .shell .hero-meta { flex-direction: column; align-items: flex-start; gap: 16px; }
   .catalog-has-hero .summary { max-width: 100%; }
   .catalog-has-hero :is(.shell, .page-shell) > .hero h1 { font-size: 26px; }
 }
