@@ -48,7 +48,7 @@
     {"id":"course-preview-audit","title":"课程预览审查建议图","status":"exploration","source":"outputs/ux-audit/course-preview-audit-suggestion.html","publicPath":"lab/ux-audit/course-preview-audit-suggestion.html","description":"UX 审查后的对照建议"},
     {"id":"course-path-mapping-lowfi","title":"阶段与单元映射","status":"archive","source":"outputs/ux-audit/course-path-unit-mapping-lowfi.html","publicPath":"lab/ux-audit/course-path-unit-mapping-lowfi.html","description":"已归档的左侧阶段与右侧内容单卡单线映射探索"},
     {"id":"content-generation-touchpoints","title":"内容生成触点","status":"lowfi","source":"outputs/ux-audit/content-generation-touchpoints-lowfi.html","publicPath":"lab/ux-audit/content-generation-touchpoints-lowfi.html","description":"搜索、AI 对话与课程预览的内容生成策略"},
-    {"id":"course-knowledge-orbit","title":"课程知识图谱","status":"exploration","source":"previews/course-knowledge-orbit/index.html","publicPath":"previews/course-knowledge-orbit/","description":"四大领域的环形课程知识网络，支持节点聚焦、搜索、缩放与学习状态展示。","collaborators":["charlottezhuang97","Codex"]},
+    {"id":"course-knowledge-orbit","title":"知识图谱","status":"current","source":"previews/course-knowledge-orbit/index.html","publicPath":"previews/course-knowledge-orbit/","description":"四大领域的环形课程知识网络，支持节点聚焦、搜索、缩放与学习状态展示。","collaborators":["charlottezhuang97","Codex"]},
     {"id":"course-knowledge-orbit-icon-styles","title":"知识节点图标 · 七套样式","status":"exploration","source":"previews/course-knowledge-orbit/icon-styles.html","publicPath":"previews/course-knowledge-orbit/icon-styles.html","description":"比较七套节点图标与三种学习状态，点击后将所选样式带入知识图谱。","collaborators":["charlottezhuang97","Codex"]}
   ]
 }

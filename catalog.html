@@ -16,7 +16,7 @@
 </style>
   <link rel="stylesheet" href="assets/css/catalog-switch.css?v=2">
   <link rel="stylesheet" href="assets/css/catalog-covers.css?v=borderless-1">
-  <link rel="stylesheet" href="assets/css/catalog-banner.css?v=5">
+  <link rel="stylesheet" href="assets/css/catalog-banner.css?v=dark-6">
 </head>
 <body class="catalog-has-hero">
   <header class="top catalog-topbar"><div class="catalog-header-brand"><strong>Ascend Learn Explore</strong><span>设计资产目录</span></div><nav class="asset-switch" aria-label="设计资产"><a href="catalog.html#designs" data-asset="design" aria-current="page">设计稿</a><a href="research/competitive-analysis.html">竞品</a><a href="#user-interviews" data-asset="research">用户调研</a></nav><a class="asset-home-link" href="index.html">打开当前首页</a></header>
@@ -29,7 +29,7 @@
   <script src="assets/js/page-registry-data.js"></script>
   <script>
     const labels={current:'当前方案',lowfi:'低保真原型',exploration:'设计探索',legacy:'历史版本',archive:'归档方案'};
-    const descriptions={current:'从目标出发，连接课程、实践与个人成长的 7 个页面',lowfi:'仅用于结构和交互讨论',exploration:'高保真与审查对照稿',legacy:'已被当前页面替代的历史链路',archive:'已停止讨论或内容已合并，仅保留原链接回溯'};
+    const descriptions={current:'从目标出发，连接课程、实践与个人成长',lowfi:'仅用于结构和交互讨论',exploration:'高保真与审查对照稿',legacy:'已被当前页面替代的历史链路',archive:'已停止讨论或内容已合并，仅保留原链接回溯'};
     const pages=(window.PAGE_REGISTRY?.pages||[]).filter(page=>page.collection!=='competitive');
     // The atlas contains seven illustrations in reading order; the eighth cell is empty.
     const covers={
@@ -39,12 +39,13 @@
       learn:{x:3,y:0,kicker:'学习与理解',description:'在视频、白板与 IDE 之间切换，与 AI 学伴连续学习。'},
       'learn-stepwise':{x:0,y:1,kicker:'动手与验证',description:'跟随 MindIE 实验任务，完成环境准备、推理配置与结果验证。'},
       'ai-companion':{x:1,y:1,kicker:'陪伴与成长',description:'查看个人能力状态，获得学习建议与后续计划。'},
-      'knowledge-map':{x:2,y:1,kicker:'连接与探索',description:'探索三大领域的知识网络，查看掌握状态与推荐路线。'}
+      'knowledge-map':{x:2,y:1,kicker:'连接与探索',description:'探索三大领域的知识网络，查看掌握状态与推荐路线。'},
+      'course-knowledge-orbit':{image:'assets/images/catalog/course-knowledge-orbit-cover.png',kicker:'课程与知识网络',description:'探索四大领域的课程知识网络，点击节点聚焦，切换图标样式与学习状态。'}
     };
     function renderCard(page,status){
       const cover=status==='current'?covers[page.id]:null;
       if(!cover)return `<a class="card" href="${page.publicPath}"><div class="card-head"><span class="badge ${status}">${labels[status]}</span><code>${page.id}</code></div><h3>${page.title}</h3><p>${page.description}</p></a>`;
-      return `<a class="card illustrated-card" href="${page.publicPath}"><div class="card-cover" aria-hidden="true"><span class="cover-art" style="--cover-x:${cover.x*100/3}%;--cover-y:${cover.y*100}%"></span></div><div class="card-content"><div class="card-head"><span class="card-kicker">${cover.kicker}</span><code>${page.id}</code></div><h3>${page.title}</h3><p>${cover.description}</p></div></a>`;
+      return `<a class="card illustrated-card" href="${page.publicPath}"><div class="card-cover" aria-hidden="true">${cover.image?`<img class="research-cover-art" src="${cover.image}" alt="" width="1536" height="1024">`:`<span class="cover-art" style="--cover-x:${cover.x*100/3}%;--cover-y:${cover.y*100}%"></span>`}</div><div class="card-content"><div class="card-head"><span class="card-kicker">${cover.kicker}</span><code>${page.id}</code></div><h3>${page.title}</h3><p>${cover.description}</p></div></a>`;
     }
     const catalog=document.querySelector('#catalog');
     const summary=document.querySelector('#summary');
