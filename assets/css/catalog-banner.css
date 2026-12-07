@@ -1,4 +1,6 @@
 .catalog-has-hero {
+  --catalog-content-max: 1920px;
+  --catalog-page-gutter: clamp(20px, 2.5vw, 48px);
   --ink: #eff2fa;
   --secondary: #a1abc2;
   --line: #283044;
@@ -21,6 +23,9 @@
   background-color: var(--page);
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Crect x='10' y='10' width='4' height='4' rx='1' fill='%238798ba' fill-opacity='.09'/%3E%3C/svg%3E");
 }
+.catalog-has-hero :is(.shell, .page-shell) { width: min(var(--catalog-content-max), calc(100% - var(--catalog-page-gutter) * 2)); }
+.catalog-has-hero .catalog-topbar { padding-inline: max(var(--catalog-page-gutter), calc((100% - var(--catalog-content-max)) / 2)); }
+.catalog-has-hero .illustrated-card { min-height: clamp(410px, 28vw, 560px); }
 .catalog-has-hero::before {
   content: "";
   position: absolute;
@@ -60,6 +65,8 @@
   .catalog-has-hero :is(.shell, .page-shell) > .hero h1 { font-size: 30px; }
 }
 @media (max-width: 600px) {
+  .catalog-has-hero { --catalog-page-gutter: 12px; }
+  .catalog-has-hero .illustrated-card { min-height: 400px; }
   .catalog-has-hero::before { height: 620px; }
   .catalog-has-hero .shell > .hero { padding-top: 0; }
   .catalog-has-hero .shell .hero-meta { flex-direction: column; align-items: flex-start; gap: 16px; }
