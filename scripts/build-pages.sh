@@ -14,6 +14,7 @@ cp "$repo_root/certification-path.html" "$repo_root/custom-path.html" "$dist/"
 cp -R "$repo_root/assets" "$dist/assets"
 cp -R "$repo_root/design-system" "$dist/design-system"
 cp -R "$repo_root/docs" "$dist/docs"
+cp -R "$repo_root/workflows" "$dist/workflows"
 cp -R "$repo_root/archive/legacy-v1/." "$dist/archive/legacy-v1/"
 cp -R "$repo_root/prototypes/lowfi/." "$dist/prototypes/lowfi/"
 if [[ -d "$repo_root/prototypes/highfi" ]]; then
