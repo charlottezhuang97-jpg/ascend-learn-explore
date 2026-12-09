@@ -25,7 +25,7 @@
 }
 .catalog-has-hero :is(.shell, .page-shell) { width: min(var(--catalog-content-max), calc(100% - var(--catalog-page-gutter) * 2)); }
 .catalog-has-hero .catalog-topbar { padding-inline: max(var(--catalog-page-gutter), calc((100% - var(--catalog-content-max)) / 2)); }
-.catalog-has-hero .illustrated-card { min-height: clamp(410px, 28vw, 560px); }
+.catalog-has-hero .illustrated-card { height: 400px; min-height: 0; }
 .catalog-has-hero::before {
   content: "";
   position: absolute;
@@ -66,7 +66,7 @@
 }
 @media (max-width: 600px) {
   .catalog-has-hero { --catalog-page-gutter: 12px; }
-  .catalog-has-hero .illustrated-card { min-height: 400px; }
+  .catalog-has-hero .illustrated-card { height: 380px; min-height: 0; }
   .catalog-has-hero::before { height: 620px; }
   .catalog-has-hero .shell > .hero { padding-top: 0; }
   .catalog-has-hero .shell .hero-meta { flex-direction: column; align-items: flex-start; gap: 16px; }
