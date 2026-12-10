@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "category": "skill",
   "items": [
     {
@@ -19,7 +19,8 @@
       "document": "workflows/skills/ascend-course-media/SKILL.md",
       "download": "workflows/downloads/ascend-course-media.zip",
       "bytes": 213487,
-      "sha256": "3bb407150efd91387ab76427a22337910aea4011bc066e45eac5cf25baaa0f01"
+      "sha256": "3bb407150efd91387ab76427a22337910aea4011bc066e45eac5cf25baaa0f01",
+      "primaryWorkflow": "course"
     },
     {
       "id": "ascend-learning-visual",
@@ -38,7 +39,8 @@
       "document": "workflows/skills/ascend-learning-visual/SKILL.md",
       "download": "workflows/downloads/ascend-learning-visual.zip",
       "bytes": 1969,
-      "sha256": "cc4112f04beea49147c100b800e9ab5a4402b04cc77907df249bb394f99a81e8"
+      "sha256": "cc4112f04beea49147c100b800e9ab5a4402b04cc77907df249bb394f99a81e8",
+      "primaryWorkflow": "shared"
     },
     {
       "id": "cann-learning-journey",
@@ -57,7 +59,8 @@
       "document": "workflows/skills/cann-learning-journey/SKILL.md",
       "download": "workflows/downloads/cann-learning-journey.zip",
       "bytes": 3143899,
-      "sha256": "00b5d6e51c7884dd19f6ab8cd3dd0cd871663b2a76b36ccee5ed45e3302bef12"
+      "sha256": "00b5d6e51c7884dd19f6ab8cd3dd0cd871663b2a76b36ccee5ed45e3302bef12",
+      "primaryWorkflow": "course"
     },
     {
       "id": "reference-to-demo",
@@ -76,7 +79,8 @@
       "document": "workflows/skills/reference-to-demo/SKILL.md",
       "download": "workflows/downloads/reference-to-demo.zip",
       "bytes": 1187,
-      "sha256": "0940d47b6e6871ffe61d8f9f1578f0282f6b2c4f7ff783b9a5e8dbf468f6b39a"
+      "sha256": "0940d47b6e6871ffe61d8f9f1578f0282f6b2c4f7ff783b9a5e8dbf468f6b39a",
+      "primaryWorkflow": "delivery"
     },
     {
       "id": "prototype-review-loop",
@@ -95,7 +99,8 @@
       "document": "workflows/skills/prototype-review-loop/SKILL.md",
       "download": "workflows/downloads/prototype-review-loop.zip",
       "bytes": 1099,
-      "sha256": "48af23c946052d5977c55f0bc493fa387ee54302598119fcf3ecc2f7308cbe62"
+      "sha256": "48af23c946052d5977c55f0bc493fa387ee54302598119fcf3ecc2f7308cbe62",
+      "primaryWorkflow": "iteration"
     },
     {
       "id": "ui-ux-pro-max",
@@ -114,7 +119,8 @@
       "document": "workflows/skills/ui-ux-pro-max/SKILL.md",
       "download": "workflows/downloads/ui-ux-pro-max.zip",
       "bytes": 629280,
-      "sha256": "ea087c341bfb5b23195c7302027268ede86da802554c18a5c4896a6017b439f9"
+      "sha256": "ea087c341bfb5b23195c7302027268ede86da802554c18a5c4896a6017b439f9",
+      "primaryWorkflow": "shared"
     },
     {
       "id": "ux-audit",
@@ -133,7 +139,8 @@
       "document": "workflows/skills/ux-audit/SKILL.md",
       "download": "workflows/downloads/ux-audit.zip",
       "bytes": 1191718,
-      "sha256": "dcb343b17987325e958cf5f86f6e94dfee9f192a08e8542af2fe39e8eb23d966"
+      "sha256": "dcb343b17987325e958cf5f86f6e94dfee9f192a08e8542af2fe39e8eb23d966",
+      "primaryWorkflow": "iteration"
     },
     {
       "id": "competitive-analysis",
@@ -152,7 +159,8 @@
       "document": "workflows/skills/competitive-analysis/SKILL.md",
       "download": "workflows/downloads/competitive-analysis.zip",
       "bytes": 860,
-      "sha256": "b2cfb300554e40a70ffa99087302bda28257c2fb8d384cd7f1a3fbb759d05168"
+      "sha256": "b2cfb300554e40a70ffa99087302bda28257c2fb8d384cd7f1a3fbb759d05168",
+      "primaryWorkflow": "research"
     },
     {
       "id": "user-research-cookiy",
@@ -171,7 +179,8 @@
       "document": "workflows/skills/user-research-cookiy/SKILL.md",
       "download": "workflows/downloads/user-research-cookiy.zip",
       "bytes": 177003,
-      "sha256": "5e6f5ee7a3ad30a35689c5cbdcbde51235d6695470409c8eb0e8a54fd4943401"
+      "sha256": "5e6f5ee7a3ad30a35689c5cbdcbde51235d6695470409c8eb0e8a54fd4943401",
+      "primaryWorkflow": "research"
     },
     {
       "id": "research-insights-to-report",
@@ -190,7 +199,8 @@
       "document": "workflows/skills/research-insights-to-report/SKILL.md",
       "download": "workflows/downloads/research-insights-to-report.zip",
       "bytes": 20733,
-      "sha256": "76b5ceebd44074f8c6237a3981bef21f2be3777dec32dd715488e789ca6d350f"
+      "sha256": "76b5ceebd44074f8c6237a3981bef21f2be3777dec32dd715488e789ca6d350f",
+      "primaryWorkflow": "research"
     },
     {
       "id": "research-to-design-story",
@@ -209,7 +219,8 @@
       "document": "workflows/skills/research-to-design-story/SKILL.md",
       "download": "workflows/downloads/research-to-design-story.zip",
       "bytes": 1143,
-      "sha256": "268c3b5d216ef4f69c8d959ca93adda04bb438c2c40778e024749ca144a2963f"
+      "sha256": "268c3b5d216ef4f69c8d959ca93adda04bb438c2c40778e024749ca144a2963f",
+      "primaryWorkflow": "research"
     },
     {
       "id": "report-visual-style",
@@ -228,7 +239,8 @@
       "document": "workflows/skills/report-visual-style/SKILL.md",
       "download": "workflows/downloads/report-visual-style.zip",
       "bytes": 12217,
-      "sha256": "1e93505713584e89f88fd21554c9d244740501336c9bcb80ca3013a9cab16b76"
+      "sha256": "1e93505713584e89f88fd21554c9d244740501336c9bcb80ca3013a9cab16b76",
+      "primaryWorkflow": "research"
     },
     {
       "id": "report-ppt-skill",
@@ -247,7 +259,8 @@
       "document": "workflows/skills/report-ppt-skill/SKILL.md",
       "download": "workflows/downloads/report-ppt-skill.zip",
       "bytes": 1889996,
-      "sha256": "9ce5318feaaafe7c15c1d0f55072876d200eed0ce7dcbbdb94acfbe77fbe0c40"
+      "sha256": "9ce5318feaaafe7c15c1d0f55072876d200eed0ce7dcbbdb94acfbe77fbe0c40",
+      "primaryWorkflow": "research"
     },
     {
       "id": "phase1-requirement-analysis",
@@ -266,7 +279,8 @@
       "document": "workflows/skills/phase1-requirement-analysis/SKILL.md",
       "download": "workflows/downloads/phase1-requirement-analysis.zip",
       "bytes": 44688,
-      "sha256": "9bc2bb8935d2d2c8205fb15984e3633e4e336ef5dc7b50f565067d0a986dd33b"
+      "sha256": "9bc2bb8935d2d2c8205fb15984e3633e4e336ef5dc7b50f565067d0a986dd33b",
+      "primaryWorkflow": "delivery"
     },
     {
       "id": "phase2-demo-to-data",
@@ -285,7 +299,8 @@
       "document": "workflows/skills/phase2-demo-to-data/SKILL.md",
       "download": "workflows/downloads/phase2-demo-to-data.zip",
       "bytes": 19075,
-      "sha256": "9e9fa25811676e9d60db38bc453987c7530fcbe90c89dbd5fac109c440d2b7f4"
+      "sha256": "9e9fa25811676e9d60db38bc453987c7530fcbe90c89dbd5fac109c440d2b7f4",
+      "primaryWorkflow": "delivery"
     },
     {
       "id": "imagegen",
@@ -304,7 +319,8 @@
       "document": "workflows/skills/imagegen/SKILL.md",
       "download": "workflows/downloads/imagegen.zip",
       "bytes": 44214,
-      "sha256": "681ddb4ad6d06a2acc78a3535b583f8d0c1ea800ecda3d56370d3310fd2cd4ba"
+      "sha256": "681ddb4ad6d06a2acc78a3535b583f8d0c1ea800ecda3d56370d3310fd2cd4ba",
+      "primaryWorkflow": "shared"
     },
     {
       "id": "web-clone",
@@ -323,7 +339,8 @@
       "document": "workflows/skills/web-clone/SKILL.md",
       "download": "workflows/downloads/web-clone.zip",
       "bytes": 89404,
-      "sha256": "6c7ef7c17e3f2e4873ee595dbfbbdef7ec245b1d8d9b5873b1f89404f7c79eb2"
+      "sha256": "6c7ef7c17e3f2e4873ee595dbfbbdef7ec245b1d8d9b5873b1f89404f7c79eb2",
+      "primaryWorkflow": "delivery"
     },
     {
       "id": "commit-and-publish",
@@ -342,7 +359,8 @@
       "document": "workflows/skills/commit-and-publish/SKILL.md",
       "download": "workflows/downloads/commit-and-publish.zip",
       "bytes": 12097,
-      "sha256": "00a6bb9275d49ebb3462a522145028bae6e416debfabcdffd9962e686b812d30"
+      "sha256": "00a6bb9275d49ebb3462a522145028bae6e416debfabcdffd9962e686b812d30",
+      "primaryWorkflow": "shared"
     },
     {
       "id": "skill-creator",
@@ -361,7 +379,8 @@
       "document": "workflows/skills/skill-creator/SKILL.md",
       "download": "workflows/downloads/skill-creator.zip",
       "bytes": 21270,
-      "sha256": "6656e54755638e8efcf275a472b9672eaa8a9a1b9e59dc210e275b03b59e1e66"
+      "sha256": "6656e54755638e8efcf275a472b9672eaa8a9a1b9e59dc210e275b03b59e1e66",
+      "primaryWorkflow": "shared"
     }
   ]
 }

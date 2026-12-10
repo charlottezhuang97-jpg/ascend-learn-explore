@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="assets/css/catalog-switch.css?v=2">
   <link rel="stylesheet" href="assets/css/catalog-covers.css?v=compact-1209">
   <link rel="stylesheet" href="assets/css/catalog-banner.css?v=compact-1209">
-<link rel="stylesheet" href="assets/css/catalog-workflows.css?v=workflow1209">
+<link rel="stylesheet" href="assets/css/catalog-workflows.css?v=workflow1210-public">
 <script>document.documentElement.dataset.catalogAsset=location.hash.startsWith("#workflows")?"workflow":location.hash==="#user-interviews"?"research":"design";</script>
 </head>
 <body class="catalog-has-hero">
@@ -28,10 +28,12 @@
     <section class="group research-group" id="user-interviews" aria-labelledby="user-interviews-title"><div class="group-head"><div><h2 id="user-interviews-title">用户调研</h2><p>用户研究与问卷测评报告</p></div><span>2 份报告</span></div><div class="cards"><a class="card illustrated-card prototype-report-card" href="https://charlottezhuang97-jpg.github.io/ascend-learn-explore/research/prototype-evaluation-report/#cover"><div class="card-cover" aria-hidden="true"><img class="research-cover-art" src="assets/images/catalog/prototype-evaluation-cover.png" alt="" width="1536" height="1024"></div><div class="card-content"><div class="card-head"><span class="card-kicker">原型评估与设计优化</span><code>PROTOTYPE EVALUATION</code></div><h3>原型评估报告</h3><p>结合访谈与问卷，查看用户观点、用户画像、学习旅程、核心发现及八个场景的改进方案。</p></div></a><a class="card illustrated-card" href="research/survey-report/"><div class="card-cover" aria-hidden="true"><img class="research-cover-art" src="assets/images/catalog/user-research-cover.png" alt="" width="1536" height="1024"></div><div class="card-content"><div class="card-head"><span class="card-kicker">倾听与洞察</span><code>SURVEY REPORT</code></div><h3>问卷测评用户研究报告</h3><p>查看单任务评价、学习实践需求与功能优先级判断。</p></div></a></div></section>
     <section class="rules"><h2>维护规则</h2><ol><li>当前方案保留稳定入口，参与首页到学习页的主链路。</li><li>低保真放入 <code>prototypes/lowfi/</code>，高保真与审查产物放入 <code>outputs/</code>。</li><li>历史版本记录已被正式页面替代的旧链路；归档方案记录停止讨论或已合并的独立探索，均保留原公开链接。</li><li>新增页面时先登记到 <code>page-registry.json</code>，再决定是否进入 GitHub Pages 发布白名单。</li></ol></section>
     <section id="workflow-summary" class="workflow-library" aria-labelledby="workflowTitle" hidden>
-      <div class="workflow-heading"><div><span class="workflow-eyebrow">可复用的项目方法</span><h1 id="workflowTitle">工作流总结</h1><p>把课程制作、界面设计、研究分析与发布过程沉淀为可复用的 skill。查看用途和适用场景，下载完整技能包，再按项目实际条件使用。</p></div><a class="workflow-download-all" href="workflows/downloads/ascend-project-skills.zip" download>下载全部技能包 ↓</a></div>
-      <div class="workflow-toolbar"><button type="button" class="workflow-category" aria-pressed="true">skill <span id="workflowSkillCount">19</span></button><span id="workflowResultCount" class="workflow-result-count" role="status" aria-live="polite">正在读取工作流…</span><label class="workflow-search"><span class="sr-only">搜索工作流</span><input id="workflowSearch" type="search" placeholder="搜索名称、用途或场景" aria-label="搜索工作流名称、用途或场景"></label></div>
-      <div id="workflowSkills" class="workflow-grid"><p class="empty">正在读取工作流…</p></div>
-      <p class="workflow-footer">2 项项目专用工作流 · 17 项通用方法。项目专用项沿用当前学习中心约定；下载包含 SKILL.md 与随附资源，适用依赖见详情。</p>
+      <div class="workflow-heading"><div><span class="workflow-eyebrow">可复用的项目方法</span><h1 id="workflowTitle">工作流总结</h1><p>按课程生产、工程交付、研究汇报和页面优化组织 skill，查看适用场景、前后顺序与交接产物。</p></div><a class="workflow-download-all" href="workflows/downloads/ascend-project-skills.zip" download>下载全部技能包 ↓</a></div>
+      <div class="workflow-toolbar"><button type="button" class="workflow-category" data-select-workflow="all" aria-pressed="true">skill <span id="workflowSkillCount">19</span></button><button type="button" class="workflow-category workflow-shared-filter" data-select-workflow="shared" aria-pressed="false">共用支撑</button><span id="workflowResultCount" class="workflow-result-count" role="status" aria-live="polite">正在读取工作流…</span><label class="workflow-search"><span class="sr-only">搜索工作流</span><input id="workflowSearch" type="search" placeholder="搜索名称、用途或场景" aria-label="搜索工作流名称、用途或场景"></label></div>
+      <div id="workflowPaths" class="workflow-paths" aria-label="按工作流查看"></div>
+      <section id="workflowPlan" class="workflow-plan" aria-label="工作流执行顺序" hidden></section>
+      <div id="workflowSkills" class="workflow-groups"><p class="empty">正在读取工作流…</p></div>
+      <p class="workflow-footer">共 19 项 skill，按主要职责归类；同一 skill 可参与多条流程。查看流程与使用说明，按实际任务选择所需步骤。</p>
     </section>
   </main>
   <dialog id="workflowSkillDialog" class="workflow-dialog" aria-labelledby="workflowDialogTitle">
@@ -99,6 +101,6 @@
     addEventListener('hashchange',syncAssetTab);
     syncAssetTab();
   </script>
-  <script src="assets/js/catalog-workflows.js?v=workflow1209"></script>
+  <script src="assets/js/catalog-workflows.js?v=workflow1210-public"></script>
 </body>
 </html>
