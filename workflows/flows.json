@@ -7,7 +7,6 @@
       "id": "course",
       "title": "课程生产与更新",
       "skillIds": [
-        "cann-learning-journey",
         "ascend-course-media"
       ]
     },
@@ -66,19 +65,17 @@
         {
           "id": "sources",
           "title": "定位课程与官方依据",
-          "skills": [
-            "cann-learning-journey"
-          ],
+          "skills": [],
           "input": [
             "learning-goal.json"
           ],
           "output": [
             "source-records.json"
           ],
-          "gate": "记录具体资料页、适用版本、来源与核验结果；已有资料可直接接入。",
+          "gate": "记录具体官方资料页、适用版本、来源与核验结果；已有资料可直接接入。",
           "dependsOn": [],
           "mode": "sequence",
-          "automation": "agent",
+          "automation": "review",
           "optional": false
         },
         {

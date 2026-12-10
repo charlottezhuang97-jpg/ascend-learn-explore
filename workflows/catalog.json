@@ -43,26 +43,6 @@
       "primaryWorkflow": "shared"
     },
     {
-      "id": "cann-learning-journey",
-      "title": "CANN 学习旅程地图",
-      "category": "skill",
-      "scope": "通用方法",
-      "tags": [
-        "课程策划",
-        "昇腾学习"
-      ],
-      "purpose": "根据学习意图整理课程、学习路径及官方入口，生成可点击的学习地图。",
-      "scenario": "从“我想学算子、训练、推理或 RAG”快速建立学习路线。",
-      "input": "学习主题与学习目标",
-      "output": "可交互的单文件 HTML 学习地图",
-      "note": "需核对昇腾社区具体课程链接；不以入口首页冒充课程页。",
-      "document": "workflows/skills/cann-learning-journey/SKILL.md",
-      "download": "workflows/downloads/cann-learning-journey.zip",
-      "bytes": 3143899,
-      "sha256": "00b5d6e51c7884dd19f6ab8cd3dd0cd871663b2a76b36ccee5ed45e3302bef12",
-      "primaryWorkflow": "course"
-    },
-    {
       "id": "reference-to-demo",
       "title": "参考材料转交互 Demo",
       "category": "skill",

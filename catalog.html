@@ -29,11 +29,11 @@
     <section class="rules"><h2>维护规则</h2><ol><li>当前方案保留稳定入口，参与首页到学习页的主链路。</li><li>低保真放入 <code>prototypes/lowfi/</code>，高保真与审查产物放入 <code>outputs/</code>。</li><li>历史版本记录已被正式页面替代的旧链路；归档方案记录停止讨论或已合并的独立探索，均保留原公开链接。</li><li>新增页面时先登记到 <code>page-registry.json</code>，再决定是否进入 GitHub Pages 发布白名单。</li></ol></section>
     <section id="workflow-summary" class="workflow-library" aria-labelledby="workflowTitle" hidden>
       <div class="workflow-heading"><div><span class="workflow-eyebrow">可复用的项目方法</span><h1 id="workflowTitle">工作流总结</h1><p>按课程生产、工程交付、研究汇报和页面优化组织 skill，查看适用场景、前后顺序与交接产物。</p></div><a class="workflow-download-all" href="workflows/downloads/ascend-project-skills.zip" download>下载全部技能包 ↓</a></div>
-      <div class="workflow-toolbar"><button type="button" class="workflow-category" data-select-workflow="all" aria-pressed="true">skill <span id="workflowSkillCount">19</span></button><button type="button" class="workflow-category workflow-shared-filter" data-select-workflow="shared" aria-pressed="false">共用支撑</button><span id="workflowResultCount" class="workflow-result-count" role="status" aria-live="polite">正在读取工作流…</span><label class="workflow-search"><span class="sr-only">搜索工作流</span><input id="workflowSearch" type="search" placeholder="搜索名称、用途或场景" aria-label="搜索工作流名称、用途或场景"></label></div>
+      <div class="workflow-toolbar"><button type="button" class="workflow-category" data-select-workflow="all" aria-pressed="true">skill <span id="workflowSkillCount">18</span></button><button type="button" class="workflow-category workflow-shared-filter" data-select-workflow="shared" aria-pressed="false">共用支撑</button><span id="workflowResultCount" class="workflow-result-count" role="status" aria-live="polite">正在读取工作流…</span><label class="workflow-search"><span class="sr-only">搜索工作流</span><input id="workflowSearch" type="search" placeholder="搜索名称、用途或场景" aria-label="搜索工作流名称、用途或场景"></label></div>
       <div id="workflowPaths" class="workflow-paths" aria-label="按工作流查看"></div>
       <section id="workflowPlan" class="workflow-plan" aria-label="工作流执行顺序" hidden></section>
       <div id="workflowSkills" class="workflow-groups"><p class="empty">正在读取工作流…</p></div>
-      <p class="workflow-footer">共 19 项 skill，按主要职责归类；同一 skill 可参与多条流程。查看流程与使用说明，按实际任务选择所需步骤。</p>
+      <p class="workflow-footer">共 18 项 skill，按主要职责归类；同一 skill 可参与多条流程。查看流程与使用说明，按实际任务选择所需步骤。</p>
     </section>
   </main>
   <dialog id="workflowSkillDialog" class="workflow-dialog" aria-labelledby="workflowDialogTitle">
@@ -101,6 +101,6 @@
     addEventListener('hashchange',syncAssetTab);
     syncAssetTab();
   </script>
-  <script src="assets/js/catalog-workflows.js?v=workflow1210-public"></script>
+  <script src="assets/js/catalog-workflows.js?v=workflow1210-clean"></script>
 </body>
 </html>
