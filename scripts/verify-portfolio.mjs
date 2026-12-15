@@ -7,7 +7,12 @@ const root=resolve(process.argv[2]||'.'),dir=resolve(root,'workflows/portfolio')
 const load=file=>readFile(resolve(root,file),'utf8');
 const src=await load('workflows/portfolio/folio.js');
 const {items,pitch}=vm.runInNewContext(src.split('const tree=')[0]+';({items,pitch})');
-assert((await load('catalog.html')).includes('href="workflows/portfolio/"'));
+assert.doesNotMatch(await load('catalog.html'), /href=["'][^"']*workflows\/portfolio/);
+const home=await load('workflows/portfolio/index.html');
+for(const file of ['folio.js','folio.css']){
+  assert(home.includes('"'+file+'"'));
+  await access(resolve(dir,file));
+}
 const skills=new Set(JSON.parse(await load('workflows/catalog.json')).items.map(s=>s.id));
 const ids=new Set(items.map(t=>t.id));
 assert.equal(ids.size,items.length);
