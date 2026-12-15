@@ -18,20 +18,37 @@ entry(2,'evidence','研究发现与设计依据','为什么先解决实验环境
 entry(2,'interview','用户招募与访谈','观察学习者能否独立完成第一次实践','让参与者实际操作，记录他们在哪一步犹豫、求助或放弃。',null,'可用性测试提纲',['最近一次学习经历','独立找到目标课节','补全代码并解释结果','回看困难与帮助'],'查看访谈提纲',manual+'#guide','按是否独立搭建过开发环境、是否完成过算子任务分组。从课程学员、开发者社区和高校社群邀请，说明用途、时长、退出方式，单独征得录音同意。','给出“计算两个向量的差并说明如何确认结果”的任务，不提示按钮。遇到停顿先问“你在找什么？”结束后追问“哪一步让你相信结果正确？”','这是可复用的研究方案。记录自主完成、经提示完成和未完成，公开案例仅使用授权且去标识的材料。',{'招募方法':manual+'#recruit','研究 Skill':skill('user-research-cookiy')});
 entry(2,'impact','价值验证与复盘','怎样判断设计真的有帮助？','分别衡量学习者的任务表现和团队的交付成本，让每项结论都能回到原始记录。',null,'指标与证据',['任务完成与耗时','错误恢复与求助','人工干预与返工','门禁发现与线上遗漏'],'查看项目汇报',pitch,'用难度相近的任务对比原流程和新流程，轮换体验顺序。记录首次正确输出耗时、独立完成率和结果解释准确性，保留失败样本。','以向量减法为例，运行成功后再请学习者说明减数顺序。工程侧按同类改动记录澄清、返工、人工干预、门禁发现问题和交付耗时。','这些是验证口径。缺少前后对照数据时，作品集只展示设计选择和可复核材料，不填写提升百分比。',{'研究汇报 Skill':skill('research-to-design-story'),'工作流与技能库':root+'catalog.html#workflows'});
 const tree=document.querySelector('nav'), menu=document.querySelector('#menu'), page=document.querySelector('main'), modal=document.querySelector('dialog');
-tree.innerHTML=groups.map((g,i)=>'<section><strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[i]+'"/></svg>'+g+'</strong>'+items.filter(t=>t.group===i).map(t=>'<a href="#'+t.id+'">'+t.name+'</a>').join('')+'</section>').join('')+'<a class="mobile-back" href="../../catalog.html">返回设计目录 ↗</a>';
+tree.innerHTML='<a class="summary" href="#overview">项目总览</a>'+groups.map((g,i)=>'<section><strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[i]+'"/></svg>'+g+'</strong>'+items.filter(t=>t.group===i).map(t=>'<a href="#'+t.id+'">'+t.name+'</a>').join('')+'</section>').join('')+'<a class="mobile-back" href="../../catalog.html">返回设计目录 ↗</a>';
 function toggle(open){tree.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.textContent=open?'收起 ×':'目录 ☰'}
 menu.onclick=()=>toggle(!tree.classList.contains('open'));
 tree.onclick=()=>toggle(false);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tree.classList.contains('open')){toggle(false);menu.focus()}});
 function render(){
-const t=items.find(v=>v.id===location.hash.slice(1))||items[0],i=items.indexOf(t),next=items[(i+1)%items.length];
-document.title=t.name+' · 昇腾开发者学习中心设计作品集';
-tree.querySelectorAll('a').forEach(a=>{if(a.hash==='#'+t.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+const [,selected]=location.hash.split('/');
+const t=items.find(v=>v.id===location.hash.slice(1)),i=items.indexOf(t),next=items[(i+1)%items.length];
+document.title=(t?.name||'项目总览')+' · 昇腾开发者学习中心设计作品集';
+tree.querySelectorAll('a').forEach(a=>{if(a.hash==='#'+(t?.id||'overview'))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+if(!t){
+  page.innerHTML=overview(selected);
+  if(selected)page.querySelector('.choices').scrollIntoView();
+  else window.scrollTo(0,0);
+  return;
+}
 const frame=t.art?'<button aria-label="放大项目截图"><img src="'+pitch+'pitch-assets/innovation-'+t.art+'.png" alt="'+t.name+' · 项目汇报截图"></button>':'<ol>'+t.caption.map(x=>'<li>'+x+'</li>').join('')+'</ol>';
 page.innerHTML='<article><small>'+groups[t.group]+'　 /　'+t.name+'</small><h1 tabindex="-1">'+t.title+'</h1><p class="lead">'+t.lead+'</p><figure><figcaption><small>ASCEND LEARN　/　'+String(i+1).padStart(2,'0')+'</small><h2>'+t.focus+'</h2>'+(t.art?'<p>'+t.caption+'</p>':'')+'<a class="cta" href="'+t.url+'">'+t.action+' ↗</a></figcaption>'+frame+'</figure>'+(t.art?'<div class="source">图源 · 学练验创新汇报　/　点击画面放大</div>':'')+
 [['设计方法',t.method],['项目中的应用',t.example],['验证与边界',t.limit]].map(([key,val])=>'<section class="row"><h3>'+key+'</h3><p>'+val+'</p></section>').join('')+
-'<div class="links">'+Object.entries(t.links).map(([label,url])=>'<a href="'+url+'">'+label+' ↗</a>').join('')+'</div><footer><a href="#journey">回到案例开篇</a><a href="#'+next.id+'">下一篇　'+next.name+' →</a></footer></article>';
-if(t.art)page.querySelector('button').onclick=()=>{const img=modal.querySelector('img');img.src=page.querySelector('img').src;img.alt=t.name;modal.showModal()};
+'<div class="links">'+Object.entries(t.links).map(([label,url])=>'<a href="'+url+'">'+label+' ↗</a>').join('')+'</div><footer><a href="#overview">回到项目总览</a><a href="#'+next.id+'">下一篇　'+next.name+' →</a></footer></article>';
+const related=cases.filter(c=>c.refs.includes(t.id));
+for(const c of related){
+ const a=document.createElement('a');
+ a.href='#overview/'+c.id;a.textContent='对照原体验 · '+c.name+' ↗';
+ page.querySelector('.links').append(a);
+}
 window.scrollTo(0,0);
 }
-window.addEventListener('hashchange',()=>{modal.close();render();page.querySelector('h1').focus({preventScroll:true})});render();
+page.addEventListener('click',event=>{
+ const source=event.target.closest('button')?.querySelector('img');
+ if(!source)return;
+ const img=modal.querySelector('img');img.src=source.src;img.alt=source.alt;modal.showModal();
+});
+window.addEventListener('hashchange',()=>{modal.close();render();(page.querySelector('.choices [aria-current]')||page.querySelector('h1')).focus({preventScroll:true})});render();

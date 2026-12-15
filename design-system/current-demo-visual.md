@@ -172,3 +172,21 @@
 
 ### Catalog 作品集
 作品集使用独立左侧三类目录，窄屏切换为可收起的目录。案例先呈现设计决策与对应画面，再列方法、项目应用、可复核材料和证据边界。历史截图明确标注来源，未验收版本和内部记录不进入公开目录。
+
+作品集独立直达，不出现在 Catalog 导航。默认总览按学习任务呈现原体验与新方案，桌面并列、窄屏纵排，保留示例来源与放大操作。每个案例维护一组产品、工程、方法章节引用，从章节可返回对应的设计对照。
+
+新增案例时，在 workflows/portfolio/cases.js 的 cases 数组中按以下模板增加一项。图片名对应 prototypes/highfi/innovation-pitch/pitch-assets 下不含扩展名的 PNG 文件，使用已公开或获准展示的材料。
+
+```js
+{
+  id: 'unique-task', name: '任务简称', question: '用户在什么地方遇到问题？',
+  before: ['原图名', '原体验来源', '原先怎么操作'],
+  after: ['新图名', '新方案来源', '具体有何变化'],
+  choice: '设计师做了什么取舍，依据是什么',
+  ai: 'AI 实际承担的工作和人工复核范围',
+  check: '验证任务、指标、证据边界',
+  refs: ['产品章节 ID', '工程章节 ID', '方法章节 ID']
+}
+```
+
+运行 node scripts/verify-portfolio.mjs 检查引用，构建后运行 node scripts/verify-portfolio.mjs .pages-dist 复核发布文件。再检查三个视口下的切换、放大与章节往返。
