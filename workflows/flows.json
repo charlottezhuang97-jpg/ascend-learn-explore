@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-18",
   "execution": "definition-only",
   "groups": [
     {
@@ -48,7 +48,8 @@
         "ui-ux-pro-max",
         "imagegen",
         "commit-and-publish",
-        "skill-creator"
+        "skill-creator",
+        "design-self-review-public"
       ]
     }
   ],

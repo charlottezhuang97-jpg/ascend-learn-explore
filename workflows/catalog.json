@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-18",
   "category": "skill",
   "items": [
     {
@@ -360,6 +360,27 @@
       "download": "workflows/downloads/skill-creator.zip",
       "bytes": 21270,
       "sha256": "6656e54755638e8efcf275a472b9672eaa8a9a1b9e59dc210e275b03b59e1e66",
+      "primaryWorkflow": "shared"
+    },
+    {
+      "id": "design-self-review-public",
+      "title": "设计绩效与劳动态度自评",
+      "category": "skill",
+      "scope": "通用方法",
+      "tags": [
+        "绩效自评",
+        "劳动态度",
+        "字数校验"
+      ],
+      "purpose": "从项目材料中提炼个人贡献，先写结果，再解释设计决策与用户价值。",
+      "scenario": "撰写年度或阶段自评，区分团队结果与个人职责，按提交要求精简。",
+      "input": "本期项目记录、个人职责、可核实的反馈与篇幅限制",
+      "output": "绩效自评、劳动态度自评及本地字符统计",
+      "note": "公开版仅含通用方法、虚构示例及本地计数工具。",
+      "document": "workflows/skills/design-self-review-public/SKILL.md",
+      "download": "workflows/downloads/design-self-review-public.zip",
+      "bytes": 4194,
+      "sha256": "fd9ce285dce79888d8ac4abe2c806dab2612dde7d6be75d0e4d1aa3c486f5517",
       "primaryWorkflow": "shared"
     }
   ]
